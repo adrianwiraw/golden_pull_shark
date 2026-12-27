@@ -12,3 +12,4 @@
 - [ ] tinjau vector @ 2026-12-27 11:29
 - [ ] tinjau quartz @ 2026-12-27 18:45
 - [ ] tinjau orbit @ 2026-12-27 19:01
+- [ ] tinjau ember @ 2026-12-27 19:33
