@@ -17,3 +17,4 @@
 - [ ] tinjau cobalt @ 2026-12-28 16:20
 - [ ] tinjau ember @ 2026-12-28 16:52
 - [ ] tinjau mosaic @ 2026-12-28 19:33
+- [ ] tinjau cinder @ 2026-12-28 21:10
