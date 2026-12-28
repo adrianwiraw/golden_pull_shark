@@ -15,3 +15,4 @@
 - [ ] tinjau ember @ 2026-12-27 19:33
 - [ ] tinjau mosaic @ 2026-12-28 13:55
 - [ ] tinjau cobalt @ 2026-12-28 16:20
+- [ ] tinjau ember @ 2026-12-28 16:52
