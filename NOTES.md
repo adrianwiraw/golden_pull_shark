@@ -19,3 +19,4 @@
 - [ ] tinjau mosaic @ 2026-12-28 19:33
 - [ ] tinjau cinder @ 2026-12-28 21:10
 - [ ] tinjau obsidian @ 2026-12-29 12:50
+- [ ] tinjau basalt @ 2026-12-29 13:06
