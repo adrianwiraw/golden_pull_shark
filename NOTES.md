@@ -21,3 +21,4 @@
 - [ ] tinjau obsidian @ 2026-12-29 12:50
 - [ ] tinjau basalt @ 2026-12-29 13:06
 - [ ] tinjau mosaic @ 2026-12-29 15:47
+- [ ] tinjau signal @ 2026-12-29 16:36
