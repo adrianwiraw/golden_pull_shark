@@ -29,3 +29,4 @@
 - [ ] tinjau cinder @ 2026-12-30 14:59
 - [ ] tinjau tessera @ 2026-12-30 16:20
 - [ ] tinjau quartz @ 2026-12-30 19:01
+- [ ] tinjau ridge @ 2026-12-30 19:33
