@@ -44,3 +44,4 @@
 - [ ] tinjau orbit @ 2027-01-01 16:36
 - [ ] tinjau obsidian @ 2027-01-01 19:17
 - [ ] tinjau nimbus @ 2027-01-01 20:21
+- [ ] tinjau mosaic @ 2027-01-01 21:10
