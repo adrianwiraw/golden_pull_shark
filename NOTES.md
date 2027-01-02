@@ -52,3 +52,4 @@
 - [ ] tinjau lumen @ 2027-01-02 16:31
 - [ ] tinjau delta @ 2027-01-02 18:07
 - [ ] tinjau signal @ 2027-01-02 18:40
+- [ ] tinjau vector @ 2027-01-02 20:48
