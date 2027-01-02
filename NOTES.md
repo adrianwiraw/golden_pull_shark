@@ -50,3 +50,4 @@
 - [ ] tinjau quartz @ 2027-01-02 14:22
 - [ ] tinjau ridge @ 2027-01-02 15:42
 - [ ] tinjau lumen @ 2027-01-02 16:31
+- [ ] tinjau delta @ 2027-01-02 18:07
